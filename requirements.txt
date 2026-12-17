@@ -6,3 +6,5 @@ edge-tts
 Pillow
 pydantic
 aiofiles
+imageio-ffmpeg
+python-dotenv
