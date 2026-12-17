@@ -82,6 +82,9 @@ EDGE_VOICE_MAP = {
     "onyx": "en-US-ChristopherNeural",
     "shimmer": "en-US-MichelleNeural",
 }
+@app.get("/")
+def root():
+    return FileResponse(BASE_DIR.parent / "frontend" / "index.html")
 
 
 async def generate_free_edge_tts(text: str, voice: str = "nova") -> Optional[str]:
